@@ -1,0 +1,26 @@
+<html>
+    <body>
+        <h2 style="text-align: center;color:red">Sum Of Numbers</h2>
+        <center>
+            <b>Enter the Number : </b> <input type="number" style="height: 40px;" id="num1"><br><br><br>
+            <button onclick="memo()">Submit</button><br><br><br>
+            
+            <div id="result"></div>
+
+            <script>
+                function memo()
+                {
+                    let sum = 0;
+                    let n = parseFloat(document.getElementById('num1').value);
+                    let i;
+
+                    for(i=1;i<=n;i++)
+                    {
+                        sum +=i;
+                    }
+                    document.getElementById('result').innerHTML='Output :' + sum
+                }
+            </script>
+        </center>
+    </body>
+</html>

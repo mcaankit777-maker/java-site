@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Number Guessing Game</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+      background-color: #f4f4f9;
+    }
+    input, button {
+      padding: 10px;
+      margin: 10px;
+      font-size: 16px;
+    }
+    #message {
+      font-weight: bold;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎯 Number Guessing Game</h1>
+  <p>Guess a number between 1 and 100</p>
+  
+  <input type="number" id="guess" placeholder="Enter your guess">
+  <button onclick="checkGuess()">Submit Guess</button>
+  
+  <p id="message"></p>
+  
+  <script>
+    // Generate a random number between 1 and 100
+    let secretNumber = Math.floor(Math.random() * 100) + 1;
+    let attempts = 0;
+
+    function checkGuess() {
+      let userGuess = document.getElementById("guess").value;
+      attempts++;
+
+      if (userGuess == secretNumber) {
+        document.getElementById("message").innerHTML = 
+          `🎉 Correct! The number was ${secretNumber}. You guessed it in ${attempts} attempts.`;
+      } else if (userGuess < secretNumber) {
+        document.getElementById("message").innerHTML = "Too low! Try again.";
+      } else if (userGuess > secretNumber) {
+        document.getElementById("message").innerHTML = "Too high! Try again.";
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<html>
+    <body>
+        <h2 style=" color:brown;text-align:center">Temperature</h2>
+
+        <center>
+
+            <b>Enter Temperature : </b> <input type="number" style="height: 40px;" id="tem1">
+            <br><br>
+            <button onclick="demo()">Submit</button><br><br><br>
+
+            <div id="result"></div>
+        </center>
+        <script>
+            function demo(){
+                let temp=parseFloat(document.getElementById('tem1').value);
+                let result;
+
+                if(temp>30)
+                {
+                    result = 'Hot Temperature'
+                }
+                else if(temp>=15 && temp<=30)
+                {
+                    result = 'Warm Temprature'
+                }
+                else if(temp<15)
+                {
+                    result = 'Cold Temprature'
+                }
+                document.getElementById('result').innerText='Result : ' + result
+            }
+        </script>
+    </body>
+</html>

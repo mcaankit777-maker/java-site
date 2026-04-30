@@ -1,0 +1,28 @@
+<html>
+    <body>
+        <h2 style="text-align: center;color:blueviolet">Display Table</h2>
+        <center>
+            <b>Enter Table Number : </b> <input type="number" style="height: 40px;" id="num1">
+            <br><br><br>
+            <button onclick="memo()">Submit</button><br><br><br>
+            <div id="result"></div>
+            <br><br><br>
+
+            <script>
+                function memo()
+                {
+                    const num=parseFloat(document.getElementById('num1').value)
+                    let result=''
+                     let i;
+
+                     for(i=1;i<=20;i++)
+                     {
+                        result += num + '*' + i + '=' + num*i + '<br>'
+                     }
+                     document.getElementById('result').innerHTML='Output:<br>' + result
+                    
+                }
+            </script>
+        </center>
+    </body>
+</html>

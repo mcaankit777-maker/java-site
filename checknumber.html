@@ -1,0 +1,38 @@
+<html>
+
+<body>
+<h2 style="text-align: center;color:blue">Check Number</h2>
+
+<center>
+
+    <b>Enter Number : </b> <input type="number" style="height: 40px;" id="num1">
+    <br><br>
+  
+    <button onclick="demo()" >Submit</button>
+<br><br><br>
+    <div id="result"></div>
+</center>
+<br><br><br>
+  <script>
+    function demo()
+    {
+        
+            let num=parseFloat(document.getElementById('num1').value);
+            let result;
+            if(num>0)
+            {
+                result = 'Positive Number'
+            }
+            else
+            {
+                result = 'Negative Number'
+            }
+            document.getElementById('result').innerText='Output : ' + result
+    }
+        </script>
+
+</body>
+</html>
+
+      
+  

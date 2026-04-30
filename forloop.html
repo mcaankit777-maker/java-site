@@ -1,0 +1,24 @@
+<html>
+    <body>
+        <h2 style="text-align: center;color:blue" >For Loop</h2>
+        <center>
+            <b>Enter Number : </b> <input type="number" style="height: 40px;" id="num"><br><br><br>
+            <button onclick="memo()">Submit</button><br><br><br>
+            <div id="result"></div>
+        </center>
+        <script>
+            function memo()
+            {
+                let num=parseFloat(document.getElementById('num').value);
+                let i;
+                let result;
+
+                for(i=0;i<=num;i++)
+                {
+                    result += i + '<br>'
+                }
+                document.getElementById('result').innerHTML="Loop:" + result
+            }
+        </script>
+    </body>
+</html>

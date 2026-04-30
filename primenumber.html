@@ -1,0 +1,38 @@
+<html>
+    <body>
+        <h2 style="text-align: center;color:blue">Check Prime Number</h2>
+        <center>
+            <b>Enter Your Number :</b> 
+            <input type="number" style="height: 40px;" id="num1"><br><br><br>
+            <button onclick="memo()">Submit</button><br><br><br>
+            <div id="result"></div>
+
+            <script>
+                function memo() {
+                    let flag = 0;
+                    let num = parseInt(document.getElementById('num1').value);
+                    let result = '';
+
+                    if (num === 0 || num === 1) {
+                        flag = 1;
+                    }
+
+                    for (let i = 2; i <= num / 2; i++) {
+                        if (num % i === 0) {
+                            flag = 1;
+                            break;
+                        }
+                    }
+
+                    if (flag === 0) {
+                        result = 'Prime Number';
+                    } else {
+                        result = 'Not A Prime Number';
+                    }
+
+                    document.getElementById('result').innerHTML = 'Output: ' + result;
+                }
+            </script>
+        </center>
+    </body>
+</html>

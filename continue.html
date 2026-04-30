@@ -1,0 +1,34 @@
+<html>
+  <body>
+    <h2 style="text-align: center; color: blueviolet">Continue Number</h2>
+    <center>
+      <b>Enter Number : </b>
+      <input type="number" style="height: 40px;" id="num1">
+      <br><br><br>
+      <b>Enter Continue Number : </b>
+      <input type="number" style="height: 40px;" id="num2">
+      <br><br><br>
+
+      <button onclick="memo()">Submit</button>
+      <br><br><br>
+
+      <div id="result"></div>
+
+      <script>
+        function memo() {
+          let listnum = parseFloat(document.getElementById('num1').value);
+          let contnum = parseFloat(document.getElementById('num2').value);
+
+          let result = "";
+
+          for (let i = 1; i <= listnum; i++) {
+            if(i===contnum) continue;
+            result += i + "<br>";
+          }
+
+          document.getElementById('result').innerHTML = "Output:<br>" + result;
+        }
+      </script>
+    </center>
+  </body>
+</html>
